@@ -26,7 +26,7 @@ status : [ OPEN ] vagas em segurança ofensiva
 
 ## `> whoami`
 
-Pesquisador de segurança ofensiva com **background real em infraestrutura** — 3+ anos em ambientes corporativos que me dão o contexto de produção que a maioria dos pentesters de laboratório não tem. Desenvolvo ferramentas próprias em Python, conduzo análise de vulnerabilidades via OWASP e mapeio TTPs ao **MITRE ATT&CK**.
+Pesquisador de segurança ofensiva com **background real em infraestrutura** — 3+ anos em ambientes corporativos que me dão o contexto de produção para aplicar tudo que é visto em ambientes controlados/labs. Desenvolvo ferramentas próprias em Python, conduzo análise de vulnerabilidades via OWASP e mapeio TTPs ao **MITRE ATT&CK**.
 
 Conhecimento em Blue Team não como área de atuação, mas como lente: **entendo as defesas para saber o que precisar contornar**.
 
