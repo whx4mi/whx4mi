@@ -194,7 +194,7 @@ IA             →  LLM APIs · Prompt Engineering · AI Agents · MCP Protocol 
 
 **`root@kali:~# ./contact.sh --open-to "Pentest · Vuln Analysis · Red Team"`**
 
-📧 [andrescherer0@gmail.com](mailto:andrescherer0@gmail.com) · 📱 (45) 99835-5905
+📧 [andrescherer0@gmail.com](mailto:acessoriascrypt@gmail.com)
 
 <br/>
 
