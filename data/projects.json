@@ -30,5 +30,9 @@
   {
     "name": "RX 5700 / VIctory",
     "category": "pesquisa"
+  },
+  {
+    "name": "Malware Detonation Lab",
+    "category": "pesquisa"
   }
 ]
