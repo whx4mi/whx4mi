@@ -1,207 +1,84 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2500&pause=800&color=FF4757&center=true&vCenter=true&multiline=true&width=640&height=80&lines=root%40kali%3A~%23+./portfolio.sh+--operator+whx4mi;Pentester+%7C+Vuln+Analyst+%7C+Red+Team+Researcher;Building+offensive+tools+from+scratch+since+2023" alt="Typing SVG" />
+![André Scherer — infraestrutura, segurança e projetos pessoais](assets/banner.svg)
 
-<br/>
-
-```
-name   : André Luiz Scherer  //  whx4mi
-focus  : Pentest · Vulnerability Analysis · Red Team Research
-loc    : Cascavel, PR · Brasil
-status : [ OPEN ] vagas em segurança ofensiva
-```
-
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/◉_Portfolio-whx4mi.github.io-ff4757?style=for-the-badge&logoColor=white)](https://whx4mi.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/scherer0)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Top_3%25_Global-212C42?style=for-the-badge&logo=tryhackme&logoColor=red)](https://tryhackme.com/p/whx4mi)
-[![Credly](https://img.shields.io/badge/Credly-8+_Certs-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://credly.com/users/andre.scherer)
-
-![Profile Views](https://komarev.com/ghpvc/?username=whx4mi&color=ff4757&style=flat-square&label=profile+views)
+<a href="https://whx4mi.github.io"><img src="assets/link-portfolio.svg" width="150" alt="Abrir portfólio interativo"></a>
+<a href="https://linkedin.com/in/scherer0"><img src="assets/link-linkedin.svg" width="150" alt="LinkedIn"></a>
+<a href="https://credly.com/users/andre.scherer"><img src="assets/link-credly.svg" width="150" alt="Credenciais no Credly"></a>
+<a href="https://tryhackme.com/p/whx4mi"><img src="assets/link-tryhackme.svg" width="150" alt="TryHackMe"></a>
 
 </div>
 
----
+## `$ whoami`
 
-## `> whoami`
+Olá, sou **André Luiz Scherer**, de Cascavel, PR. Atuo com **suporte e infraestrutura de TI**, com uma trajetória iniciada em 2023, e estou direcionando meus estudos e projetos para a **transição à segurança ofensiva**.
 
-Pesquisador de segurança ofensiva com **background real em infraestrutura** — 3+ anos em ambientes corporativos que me dão o contexto de produção para aplicar tudo que é visto em ambientes controlados/labs. Desenvolvo ferramentas próprias em Python, conduzo análise de vulnerabilidades via OWASP e mapeio TTPs ao **MITRE ATT&CK**.
+Minha base profissional inclui suporte a usuários, Windows Server, Linux, Active Directory, gestão de ativos e rotinas de backup e recuperação. Em segurança ofensiva, desenvolvo minha prática em **laboratórios, CTFs e projetos pessoais**. Também construo aplicações web e exploro integrações com IA como apoio à pesquisa e ao desenvolvimento.
 
-Conhecimento em Blue Team não como área de atuação, mas como lente: **entendo as defesas para saber o que precisar contornar**.
+![Minha base profissional, transição para segurança ofensiva e projetos pessoais](assets/journey.svg)
 
-Integro **IA (LLMs)** ativamente no fluxo de trabalho — pesquisa técnica, análise de outputs, automação e desenvolvimento de agentes de pentest autônomos. Tecnologia como multiplicador, não atalho.
+> **Conheça meu terminal interativo:** [whx4mi.github.io/#trajetoria](https://whx4mi.github.io/#trajetoria). Experimente `whoami`, `experiencia`, `ferramentas`, `projetos` e `projeto reconx`.
 
----
+## `$ cat experiencia.txt`
 
-## `> ls active_projects/`
+| Período | Atuação | Empresa |
+| --- | --- | --- |
+| Ago. 2025 – atual | Analista de Suporte de TI | Lobus Software |
+| Fev. 2024 – ago. 2025 | Técnico de Suporte de TI | Destro Distribuidor |
+| Jul. 2023 – jan. 2024 | Auxiliar de TI | Destro Distribuidor |
 
-<table>
-<tr>
-<td width="50%">
+## `$ ls projetos/`
 
-**🔨 Em desenvolvimento**
+| Projeto | O que exploro | Contexto |
+| --- | --- | --- |
+| [ReconX](https://github.com/whx4mi/reconx) | Orquestração de reconhecimento, organização de evidências e apoio à triagem | Python, Flask, Socket.IO e SQLite · em desenvolvimento |
+| [pentk](https://github.com/whx4mi/pentk) | Scripts para descoberta de serviços e organização de módulos de testes | Shell · testes autorizados |
+| [EntregaRápida](https://github.com/whx4mi/entrega-rapida) | Leitura de etiquetas com OCR e organização de rotas | Next.js, TypeScript, Supabase e Tesseract.js · projeto pessoal |
+| Link2Pay | Vitrine digital, pedidos e integração de pagamentos para pequenos lojistas | Next.js, TypeScript e Supabase · código privado |
+| [GeminiRAT](https://whx4mi.github.io/geminirat/) | Comunicação C2 e comportamento de agentes | Python · pesquisa em laboratório |
+| [NEXUS](https://whx4mi.github.io/nexus/) | Organização de consultas e fontes abertas para reconhecimento passivo | Python · projeto pessoal |
+| [ReAct Pentest Agent](https://whx4mi.github.io/react-agent/) | LLMs, ciclos ReAct e integração de ferramentas com MCP | Experimental · em desenvolvimento |
+| [RX 5700 / VIctory](https://github.com/whx4mi/gtavi-rx5700) | Compatibilidade gráfica, renderização, memória e desempenho | Derivação de projeto existente · créditos preservados |
 
-| Projeto | Status |
-|---------|--------|
-| 🔍 ReconX v5 — Pentest Orchestrator | `████████░░` 75% |
-| 🤖 ReAct Pentest Agent — AI + MCP | `█████░░░░░` 50% |
+## `$ git activity`
 
-</td>
-<td width="50%">
+[![Calendário de contribuições exibidas no perfil do GitHub](assets/contributions.svg)](https://github.com/whx4mi?tab=overview)
 
-**✅ Concluídos**
+<p align="center">
+<img src="assets/languages.svg" width="49%" alt="Quantidade de repositórios públicos por linguagem principal, conforme a API do GitHub">
+<img src="assets/projects.svg" width="49%" alt="Oito projetos do portfólio: três de segurança, dois de desenvolvimento e três de pesquisa">
+</p>
 
-| Projeto | Stack |
-|---------|-------|
-| 🦠 GeminiRAT — C2 Framework | `Python` |
-| 🌐 NEXUS v2.0 — OSINT Platform | `Python` |
+<sub>Os gráficos mostram uma coleta datada do perfil e dos repositórios públicos, além da organização dos projetos do portfólio. A linguagem principal descreve o repositório, inclusive código derivado de outras bases; não é uma medição de proficiência. [Dados e critérios](data/README.md).</sub>
 
-</td>
-</tr>
-</table>
+## `$ cat skills.conf`
 
----
+- **No trabalho:** suporte N1/N2, Windows Server, Linux, Active Directory, ativos de TI, backup e recuperação com Acronis; contato com soluções EDR/XDR em produção.
+- **Nos estudos de segurança:** reconhecimento, enumeração, segurança web, OWASP Top 10, Nmap, Burp Suite e Wireshark, em ambientes controlados.
+- **Nos projetos pessoais:** Python, Shell, Next.js, TypeScript, Supabase e integrações com APIs.
+- **Com IA:** apoio à pesquisa, análise e desenvolvimento; experimentos com LLMs e MCP, com revisão dos resultados.
 
-## `> ls -la public_repos/`
+## `$ cat formacao.txt`
 
-<div align="center">
+<details>
+<summary>Formação contínua e credenciais</summary>
 
-[![MedusaBuilder](https://github-readme-stats.vercel.app/api/pin/?username=whx4mi&repo=MedusaBuilder&theme=dark&bg_color=090c14&title_color=ff4757&text_color=8899a6&border_color=1a2540&icon_color=ff4757)](https://github.com/whx4mi/MedusaBuilder)
-[![pentk](https://github-readme-stats.vercel.app/api/pin/?username=whx4mi&repo=pentk&theme=dark&bg_color=090c14&title_color=ff4757&text_color=8899a6&border_color=1a2540&icon_color=ff4757)](https://github.com/whx4mi/pentk)
-[![GeminiRAT-Polymorphic-Exploitation](https://github-readme-stats.vercel.app/api/pin/?username=whx4mi&repo=GeminiRAT-Polymorphic-Exploitation&theme=dark&bg_color=090c14&title_color=ff4757&text_color=8899a6&border_color=1a2540&icon_color=ff4757)](https://github.com/whx4mi/GeminiRAT-Polymorphic-Exploitation)
+- **Gestão de Segurança e Defesa Cibernética — UNINTER:** em andamento, conclusão prevista para jan. 2027.
+- **Ethical Hacker — Cisco**, 2024.
+- **Foundation Level Threat Intelligence — arcX**, 2023.
+- **Hacker Ético Associado — IBSEC**, 2023.
+- **Cybersecurity for Everyone — University of Maryland**, 2024.
 
-</div>
+[Ver credenciais no Credly](https://credly.com/users/andre.scherer).
 
----
+</details>
 
-## `> ls -la private_research/`
+## `$ cat contato.txt`
 
-> 🔒 Repositórios de pesquisa ofensiva privados por OpSec — disponíveis para revisão técnica mediante solicitação.
+Tenho interesse em oportunidades para evoluir em segurança ofensiva e em trocar experiências sobre infraestrutura e desenvolvimento.
 
-| Projeto | Descrição técnica | Stack | MITRE |
-|---------|-------------------|-------|-------|
-| 🦠 **GeminiRAT** | C2 Framework: comunicação via Sockets, persistência no registro Windows, exfiltração staged. Lab usado com Zeek + Sysmon para derivar Sigma rules | `Python` `Sockets` `Sigma` `Wazuh` | TA0011 · TA0010 · TA0003 |
-| 🔍 **ReconX v5** | Orquestrador com 8+ ferramentas (Nmap, Gobuster, Nikto, wafw00f), UI em tempo real via SocketIO, findings em SQLite por severidade | `Python` `Flask` `SocketIO` `SQLite` | TA0043 · TA0007 |
-| 🌐 **NEXUS v2.0** | OSINT platform: 145+ dorks contextuais, entity risk scoring, HIBP API, fontes BR, exportação HTML | `Python` `HIBP API` | TA0043 · TA0009 |
-| 🤖 **ReAct Pentest Agent** | Agente autônomo com ReAct loop via LLM + MCP Server expondo toolkit ofensivo. Perfis por alvo: webapp, CMS, network, API | `Claude API` `MCP` `Python` | TA0043 · TA0007 |
-
----
-
-## `> cat mitre_coverage.txt`
-
-<div align="center">
-
-**Táticas ATT&CK trabalhadas nos projetos**
-
-![TA0043](https://img.shields.io/badge/TA0043-Reconnaissance-ff4757?style=flat-square)
-![TA0042](https://img.shields.io/badge/TA0042-Resource_Dev-ff4757?style=flat-square)
-![TA0011](https://img.shields.io/badge/TA0011-Command_%26_Control-ff4757?style=flat-square)
-![TA0010](https://img.shields.io/badge/TA0010-Exfiltration-ff4757?style=flat-square)
-![TA0009](https://img.shields.io/badge/TA0009-Collection-ff4757?style=flat-square)
-![TA0007](https://img.shields.io/badge/TA0007-Discovery-c0392b?style=flat-square)
-![TA0003](https://img.shields.io/badge/TA0003-Persistence-c0392b?style=flat-square)
-![M1049](https://img.shields.io/badge/M1049-Detection_Engineering-4a5568?style=flat-square)
-
-</div>
+**[andrescherer0@gmail.com](mailto:andrescherer0@gmail.com)** · [LinkedIn](https://linkedin.com/in/scherer0) · [Portfólio interativo](https://whx4mi.github.io)
 
 ---
 
-## `> cat skills.txt`
-
-**`[ OFFENSIVE ]`**
-```
-Web Pentest    →  OWASP Top 10 · SQLi · XSS · CSRF · Auth Bypass · LFI/RFI · IDOR · BurpSuite
-Recon          →  Nmap · Gobuster · theHarvester · Shodan · Google Dorks · Enum4linux · Nikto
-Post-Exploit   →  LinPEAS · WinPEAS · Privesc Linux/Win · Metasploit · Netcat · Lateral Movement
-Research       →  MITRE ATT&CK · C2 Dev · Malware Analysis · Sigma Rules · Python Security Tools
-OSINT          →  Dork Generation · HIBP API · WHOIS/ASN · Entity Risk Scoring · BR Intel Sources
-```
-
-**`[ SUPPORTING CONTEXT ]`**
-```
-Infra & Redes  →  Linux/Win Server · Active Directory · TCP/IP · DNS · Wireshark · Tcpdump
-Blue Team      →  EDR/XDR (contato real) · Wazuh · Sigma · Zeek · Sysmon · Log Analysis
-Dev            →  Python · Flask · SocketIO · SQLite · HTML/CSS/JS · Bash
-IA             →  LLM APIs · Prompt Engineering · AI Agents · MCP Protocol · Ollama (local)
-```
-
----
-
-## `> cat certifications.txt`
-
-```
-[✓] Certified Ethical Hacker          — Cisco                        2024
-[✓] Foundation Level Threat Intel     — arcX                         2023
-[✓] Hacker Ético Associado            — IBSEC                        2023
-[✓] Cybersecurity for Everyone        — University of Maryland        2024
-[✓] Gestão de Infraestrutura de TI    — FIAP                         2024
-[✓] Junior Cybersecurity Analyst Path — Cisco                        2023
-[✓] Cyber Threat Management           — Cisco                        2023
-[~] Gestão Seg. e Defesa Cibernética  — UNINTER          (Jan/2027)
-```
-
-> 🏅 Portfólio completo: [credly.com/users/andre.scherer](https://credly.com/users/andre.scherer)
-
----
-
-## `> ./stats.sh`
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=whx4mi&show_icons=true&theme=dark&bg_color=090c14&title_color=ff4757&icon_color=ff4757&text_color=8899a6&border_color=1a2540&count_private=true&include_all_commits=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=whx4mi&layout=compact&theme=dark&bg_color=090c14&title_color=ff4757&text_color=8899a6&border_color=1a2540&langs_count=6" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=whx4mi&theme=dark&background=090c14&ring=ff4757&fire=ff4757&currStreakLabel=ff4757&border=1a2540&sideLabels=8899a6&dates=4a5568&currStreakNum=e2e8f0&sideNums=e2e8f0&mode=weekly" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=whx4mi&bg_color=090c14&color=ff4757&line=ff4757&point=e2e8f0&area=true&area_color=ff475720&hide_border=false&border_color=1a2540&radius=6" />
-
-</div>
-
----
-
-## `> ./toolkit --list`
-
-<div align="center">
-
-![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
-![BurpSuite](https://img.shields.io/badge/BurpSuite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=flat-square&logoColor=white)
-![SQLMap](https://img.shields.io/badge/SQLMap-CC2927?style=flat-square&logoColor=white)
-![Gobuster](https://img.shields.io/badge/Gobuster-333333?style=flat-square&logoColor=white)
-![Nikto](https://img.shields.io/badge/Nikto-4B0082?style=flat-square&logoColor=white)
-![Netcat](https://img.shields.io/badge/Netcat-000000?style=flat-square&logoColor=white)
-![Zeek](https://img.shields.io/badge/Zeek-2980B9?style=flat-square&logoColor=white)
-![Sysmon](https://img.shields.io/badge/Sysmon-0078D4?style=flat-square&logo=windows&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude_API-CC785C?style=flat-square&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logoColor=white)
-
-</div>
-
----
-
-<div align="center">
-
-**`root@kali:~# ./contact.sh --open-to "Pentest · Vuln Analysis · Red Team"`**
-
-📧 [andrescherer0@gmail.com](mailto:acessoriascrypt@gmail.com)
-
-<br/>
-
-*"Know your enemy and know yourself — in a hundred battles, you will never be defeated."*
-
-<br/>
-
-![Wave](https://capsule-render.vercel.app/api?type=waving&color=ff4757&height=80&section=footer&reversal=false&fontColor=ffffff)
-
-</div>
+<div align="center"><sub>Estudar · testar · documentar. Projetos de segurança voltados a laboratório e testes autorizados.</sub></div>

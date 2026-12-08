@@ -1,0 +1,34 @@
+[
+  {
+    "name": "ReconX",
+    "category": "seguranca"
+  },
+  {
+    "name": "pentk",
+    "category": "seguranca"
+  },
+  {
+    "name": "NEXUS",
+    "category": "seguranca"
+  },
+  {
+    "name": "EntregaRápida",
+    "category": "desenvolvimento"
+  },
+  {
+    "name": "Link2Pay",
+    "category": "desenvolvimento"
+  },
+  {
+    "name": "GeminiRAT",
+    "category": "pesquisa"
+  },
+  {
+    "name": "ReAct Pentest Agent",
+    "category": "pesquisa"
+  },
+  {
+    "name": "RX 5700 / VIctory",
+    "category": "pesquisa"
+  }
+]
