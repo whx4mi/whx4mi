@@ -1,0 +1,47 @@
+[
+  {
+    "id": "profile",
+    "title": "whx4mi / perfil",
+    "command": "./portfolio.sh --operator whx4mi",
+    "lines": [
+      "Infraestrutura · Segurança ofensiva · IA aplicada",
+      "",
+      "name   : André Luiz Scherer // whx4mi",
+      "base   : Suporte · Infraestrutura · Cloud",
+      "focus  : Transição para segurança ofensiva",
+      "build  : Ferramentas · Aplicações · IA aplicada",
+      "loc    : Cascavel, PR · Brasil"
+    ]
+  },
+  {
+    "id": "whoami",
+    "title": "whx4mi / sobre",
+    "command": "whoami",
+    "lines": [
+      "Minha base: suporte e infraestrutura.",
+      "Windows · Linux · Redes · Cloud · Backup e recuperação",
+      "",
+      "Em transição para segurança ofensiva:",
+      "laboratórios, CTFs, OSINT, segurança web e projetos pessoais.",
+      "",
+      "Desenvolvo ferramentas em Python e aplicações.",
+      "Uso IA com frequência: pesquisa, automação e desenvolvimento;",
+      "experimento APIs de LLMs, agentes e MCP."
+    ]
+  },
+  {
+    "id": "experience",
+    "title": "whx4mi / experiência",
+    "command": "cat experiencia.txt",
+    "lines": [
+      "SUPORTE & INFRA",
+      "Windows Server · Active Directory · Linux · Redes · Ativos",
+      "CLOUD & MONITORAMENTO",
+      "Zabbix · Grafana · Apache CloudStack · Jira · Triagem",
+      "CONTINUIDADE",
+      "Acronis · Backup · Disaster Recovery · Retenção · RTO/RPO",
+      "SEGURANÇA",
+      "Contato com EDR/XDR · Apoio em avaliações · Documentação"
+    ]
+  }
+]

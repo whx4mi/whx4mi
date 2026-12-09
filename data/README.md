@@ -13,3 +13,16 @@ node scripts/update-profile.mjs
 ```
 
 Depois, revise os SVGs e publique a atualização em um commit. O script consulta dados públicos e não exige token. Se os dados não puderem ser lidos ou validados, ele encerra sem substituir os gráficos.
+
+## Animações do terminal
+
+As cenas de apresentação, `whoami` e experiência ficam em [terminal-scenes.json](terminal-scenes.json). São animações visuais; os comandos não executam no GitHub. O portfólio mantém o terminal interativo.
+
+Para gerar os GIFs e as alternativas estáticas, instale `sharp` e execute, na raiz do repositório:
+
+```sh
+npm install --no-save sharp
+node scripts/render-terminal.cjs
+```
+
+Os comandos são digitados antes da saída, que aparece progressivamente. A cena completa permanece por 16 segundos antes de repetir. O README oferece transcrições expansíveis e imagens PNG para a preferência de movimento reduzido.

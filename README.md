@@ -1,6 +1,12 @@
 <div align="center">
 
-![whx4mi — infraestrutura, segurança ofensiva e IA aplicada](assets/header.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/terminal/profile.png">
+  <img src="assets/terminal/profile.gif" width="1000" alt="Terminal de apresentação: André Luiz Scherer, whx4mi. Base em suporte, infraestrutura e cloud; transição para segurança ofensiva; ferramentas, aplicações e IA aplicada. Cascavel, PR, Brasil.">
+</picture>
+
+<details>
+<summary>Perfil em texto</summary>
 
 ```text
 name   : André Luiz Scherer  //  whx4mi
@@ -9,6 +15,8 @@ focus  : Transição para segurança ofensiva
 build  : Ferramentas · Aplicações · IA aplicada
 loc    : Cascavel, PR · Brasil
 ```
+
+</details>
 
 <a href="https://whx4mi.github.io"><img src="assets/link-portfolio.svg" width="150" alt="Portfólio interativo"></a>
 <a href="https://linkedin.com/in/scherer0"><img src="assets/link-linkedin.svg" width="150" alt="LinkedIn"></a>
@@ -21,9 +29,19 @@ loc    : Cascavel, PR · Brasil
 
 ## `> whoami`
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/terminal/whoami.png">
+  <img src="assets/terminal/whoami.gif" width="1000" alt="Comando whoami com apresentação progressiva. Suporte e infraestrutura, estudos de segurança ofensiva, ferramentas em Python e aplicações; uso frequente de IA. Texto completo logo abaixo.">
+</picture>
+
+<details>
+<summary>Sobre mim em texto</summary>
+
 Minha base é **suporte e infraestrutura**: sistemas Windows e Linux, redes, operação cloud, backup e recuperação. Estou em **transição para segurança ofensiva**, com prática em laboratórios, CTFs e projetos pessoais.
 
 Desenvolvo ferramentas em Python, exploro OSINT e segurança web e construo aplicações para colocar ideias em prática. Uso **IA com frequência** para pesquisa técnica, automação de tarefas e desenvolvimento assistido, incluindo experimentos com APIs, agentes LLM e MCP.
+
+</details>
 
 > **Explore o terminal:** [whx4mi.github.io/#trajetoria](https://whx4mi.github.io/#trajetoria) · `whoami` · `experiencia` · `ferramentas` · `projetos` · `ia`
 
@@ -31,12 +49,22 @@ Desenvolvo ferramentas em Python, exploro OSINT e segurança web e construo apli
 
 ## `> cat experiencia.txt`
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/terminal/experience.png">
+  <img src="assets/terminal/experience.gif" width="1000" alt="Comando cat experiencia.txt com resultados progressivos: suporte e infraestrutura, cloud e monitoramento, continuidade e contato com segurança. Lista completa logo abaixo.">
+</picture>
+
+<details>
+<summary>Experiência em texto</summary>
+
 ```text
 Suporte & Infra  → Windows Server · Active Directory · Linux · Redes · Ativos
 Cloud & Monitor → Zabbix · Grafana · Apache CloudStack · Jira · Triagem
 Continuidade    → Acronis · Backup · Disaster Recovery · Retenção · RTO/RPO
 Segurança       → Contato com EDR/XDR · Apoio em avaliações · Documentação
 ```
+
+</details>
 
 ---
 
